@@ -2,11 +2,11 @@
 
 A shareable static edition of a five-session study of **John 1:1–4:42**.
 
-- **Slides:** https://0xsero.github.io/gospel-of-john-study/
-- **Study plan:** https://0xsero.github.io/gospel-of-john-study/study-plan.html
-- **Phone-friendly references:** https://0xsero.github.io/gospel-of-john-study/references.html
-- **Ten-page reading PDF:** https://0xsero.github.io/gospel-of-john-study/john-first-10-pages.pdf
-- **Reference packet PDF:** https://0xsero.github.io/gospel-of-john-study/john-references.pdf
+- **Slides:** https://0xsero.github.io/gospel-of-john-study-pages/
+- **Study plan:** https://0xsero.github.io/gospel-of-john-study-pages/study-plan.html
+- **Phone-friendly references:** https://0xsero.github.io/gospel-of-john-study-pages/references.html
+- **Ten-page reading PDF:** https://0xsero.github.io/gospel-of-john-study-pages/john-first-10-pages.pdf
+- **Reference packet PDF:** https://0xsero.github.io/gospel-of-john-study-pages/john-references.pdf
 
 The deck contains 15 slides. The plan has five sessions of 50–55 minutes. The reference packet contains 104 passages and 129 links to the John reading.
 
